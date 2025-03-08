@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@keyframes glitch {
+  0% { text-shadow: 2px 2px red, -2px -2px blue; }
+  50% { text-shadow: -2px -2px red, 2px 2px blue; }
+  100% { text-shadow: 2px -2px blue, -2px 2px red; }
+}
+
+.glitch {
+  animation: glitch 0.5s infinite alternate;
+}

@@ -1,12 +1,22 @@
-# React + Vite
+# Loup-Garou
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A helper for the game master of a Werewolf (Loup-Garou) game played on Discord. The interface is in French.
 
-Currently, two official plugins are available:
+**Try it:** https://loup-alpha.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## How it works
 
-## Expanding the ESLint configuration
+1. Enter the number of players, from 7 to 23.
+2. The app proposes a set of roles for that number.
+3. It deals the roles at random, and the game master follows who is still alive.
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+There are 20 roles in three camps (werewolves, village, neutral), each with its description.
+
+## Run it locally
+
+```bash
+npm install
+npm run dev
+```
+
+Built with React, Vite, Tailwind CSS and Framer Motion.
